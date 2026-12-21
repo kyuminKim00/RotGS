@@ -99,15 +99,16 @@ Our dataset file structure:
 <section class="section" id="BibTeX">
   <div class="container is-max-desktop content">
     <h2 class="title">BibTeX</h2>
-    <pre><code>article{https://doi.org/10.1111/cgf.70317,
+    <pre><code>@article{Kim2026RotGS,
 author = {Kim, Kyumin and Lee, Dohae and Baek, Hanul and Lee, In-Kwon},
-title = {RotGS: Rotation-Guided 3D Gaussian Splatting for Turntable Sequences without Structure-from-Motion},
+title = {{RotGS}: Rotation-Guided {3D} Gaussian Splatting for Turntable Sequences without {Structure-from-Motion}},
 journal = {Computer Graphics Forum},
-volume = {n/a},
-number = {n/a},
+year = {2026},
+volume = {45},
+number = {2},
 pages = {e70317},
 keywords = {CCS Concepts, • Computing methodologies → Reconstruction, Image-based rendering, 3D imaging},
-doi = {https://doi.org/10.1111/cgf.70317},
+doi = {10.1111/cgf.70317},
 url = {https://onlinelibrary.wiley.com/doi/abs/10.1111/cgf.70317},
 eprint = {https://onlinelibrary.wiley.com/doi/pdf/10.1111/cgf.70317},
 }</code></pre>
